@@ -1,0 +1,12 @@
+{
+  "name": "web-based-intruder-detection-alarm-system-with-location-display",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Jamoskeydev",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
